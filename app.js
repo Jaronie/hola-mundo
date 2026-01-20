@@ -1,11 +1,13 @@
 //import express module
 import express from 'express';
 
+//create an express application
+const app = express();
+
 //define port number
 const PORT = 3000;
 
-//create an express application
-const app = express();
+
 
 //define root path
 app.get('/', (req, res) => {
